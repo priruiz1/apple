@@ -1,0 +1,63 @@
+@font-face {
+    font-family: iphone;
+    src: url(fonte/MYRIADPRO-BOLD.OTF);
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+#produto{
+    width: 300px;
+    height: 300px;
+    border: solid 1px black;
+    margin: auto;
+}
+#produto.img{
+    display: block;
+    margin: auto;
+    background-size: cover;
+}
+#produto :hover{
+    background-color: darkkhaki;
+    cursor: pointer;
+    box-shadow: 10px 0px 52px 3px rgba(0,0,0,0.79);
+-webkit-box-shadow: 10px 0px 52px 3px rgba(0,0,0,0.79);
+-moz-box-shadow: 10px 0px 52px 3px rgba(0,0,0,0.79);
+}
+button{
+    width: 300px;
+    height: 50px;
+    color: black;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button :hover{
+color: #ffa600;
+}
+h1{
+    color: azure;
+    background-color: coral;
+    font-size: 45px;
+    font-family: iphone;
+    text-align: center;
+}
+h2{
+    font-size: 40px;
+    text-align: center;
+}
+h3{
+    font-size: 35px;
+    font-family: cursive;
+    text-align: center;
+}
+p{
+    font-size: 30px;
+    text-align: center;
+}
+iframe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
